@@ -1,0 +1,11 @@
+rain_level,traffic_density
+none,low
+none,high
+medium,low
+medium,high
+heavy,low
+heavy,high
+none,low
+medium,high
+heavy,high
+medium,low
